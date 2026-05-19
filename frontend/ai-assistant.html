@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- ai-assistant.html - Rule-based AI helper chat UI -->
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartCampus - AI Yardımcı</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <button class="mobile-toggle" id="sidebar-toggle" aria-label="Menü">☰</button>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo"><div class="logo-icon">SC</div><div><h1 style="font-size:1.1rem">SmartCampus</h1></div></div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item"><span class="icon">🏠</span> Panel</a>
+        <a href="chat.html" class="nav-item"><span class="icon">💬</span> Sohbet</a>
+        <a href="announcements.html" class="nav-item"><span class="icon">📢</span> Duyurular</a>
+        <a href="assignments.html" class="nav-item"><span class="icon">📝</span> Ödevler</a>
+        <a href="files.html" class="nav-item"><span class="icon">📁</span> Dosyalar</a>
+        <a href="ai-assistant.html" class="nav-item active"><span class="icon">🤖</span> AI Yardımcı</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="user-badge">
+          <div class="user-avatar" id="user-avatar">?</div>
+          <div class="user-info"><div class="name" id="user-name">...</div><div class="role" id="user-role">...</div></div>
+        </div>
+        <button class="btn btn-secondary btn-sm" id="logout-btn" style="width:100%">Çıkış</button>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="page-header">
+        <h2>AI Yardımcı</h2>
+        <p>Teknoloji konularında hazır cevaplar (API kullanılmaz)</p>
+      </header>
+      <section class="panel">
+        <div class="ai-suggestions" id="ai-suggestions">
+          <button type="button" class="chip" data-q="What is SQL?">What is SQL?</button>
+          <button type="button" class="chip" data-q="What is HTML?">What is HTML?</button>
+          <button type="button" class="chip" data-q="What is CSS?">What is CSS?</button>
+          <button type="button" class="chip" data-q="What is JavaScript?">What is JavaScript?</button>
+          <button type="button" class="chip" data-q="What is PHP?">What is PHP?</button>
+        </div>
+        <div class="ai-container">
+          <div class="ai-messages" id="ai-messages">
+            <div class="ai-bubble bot">Merhaba! SQL, HTML, CSS, JavaScript veya PHP hakkında soru sorabilirsiniz.</div>
+          </div>
+          <form id="ai-form" class="chat-input-area" style="padding:0;border:0">
+            <input type="text" id="ai-input" placeholder="Sorunuzu yazın..." autocomplete="off">
+            <button type="submit" class="btn btn-primary">Sor</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="js/auth.js"></script>
+  <script src="js/ai.js"></script>
+</body>
+</html>

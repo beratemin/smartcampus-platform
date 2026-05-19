@@ -1,0 +1,21 @@
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# JetBrains IDE
+.idea/
+
+# Log dosyaları
+*.log
+
+# Upload edilen dosyalar
+backend/uploads/*
+
+# uploads klasörünü koru
+!backend/uploads/.gitkeep
+
+# Ortam dosyaları
+.env

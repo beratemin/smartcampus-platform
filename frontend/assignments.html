@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!-- assignments.html - Assignments with deadlines -->
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartCampus - Ödevler</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <button class="mobile-toggle" id="sidebar-toggle" aria-label="Menü">☰</button>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo"><div class="logo-icon">SC</div><div><h1 style="font-size:1.1rem">SmartCampus</h1></div></div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item"><span class="icon">🏠</span> Panel</a>
+        <a href="chat.html" class="nav-item"><span class="icon">💬</span> Sohbet</a>
+        <a href="announcements.html" class="nav-item"><span class="icon">📢</span> Duyurular</a>
+        <a href="assignments.html" class="nav-item active"><span class="icon">📝</span> Ödevler</a>
+        <a href="files.html" class="nav-item"><span class="icon">📁</span> Dosyalar</a>
+        <a href="ai-assistant.html" class="nav-item"><span class="icon">🤖</span> AI Yardımcı</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="user-badge">
+          <div class="user-avatar" id="user-avatar">?</div>
+          <div class="user-info"><div class="name" id="user-name">...</div><div class="role" id="user-role">...</div></div>
+        </div>
+        <button class="btn btn-secondary btn-sm" id="logout-btn" style="width:100%">Çıkış</button>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="page-header">
+        <h2>Ödevler</h2>
+        <p>Ödev listesi ve son teslim tarihleri</p>
+      </header>
+      <section class="panel hidden" id="create-panel">
+        <h3>Yeni ödev</h3>
+        <form id="assignment-form">
+          <div class="form-group"><label for="asg-title">Başlık</label><input type="text" id="asg-title" required></div>
+          <div class="form-group"><label for="asg-desc">Açıklama</label><textarea id="asg-desc" rows="4" required></textarea></div>
+          <div class="form-group"><label for="asg-deadline">Son teslim</label><input type="datetime-local" id="asg-deadline" required></div>
+          <button type="submit" class="btn btn-primary">Ekle</button>
+        </form>
+      </section>
+      <section class="panel">
+        <h3>Ödev listesi</h3>
+        <div id="assignments-list"><p class="empty-state">Yükleniyor...</p></div>
+      </section>
+    </main>
+  </div>
+  <script src="js/auth.js"></script>
+  <script src="js/assignments.js"></script>
+</body>
+</html>
